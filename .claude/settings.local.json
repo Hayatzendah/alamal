@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(python generate_components.py:*)",
+      "Bash(npm run build:*)",
+      "Bash(find:*)",
+      "Bash(python:*)",
+      "Bash(cat:*)",
+      "Bash(timeout 30 npm run build:*)"
+    ]
+  }
+}
